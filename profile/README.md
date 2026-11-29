@@ -1,8 +1,5 @@
 # PlacaFlow
 
-**License plate recognition (LPR / ALPR) for Brazilian and Mercosur plates.**
-PlacaFlow reads plates from IP cameras (RTSP, RTMP, HLS) in the cloud or from single images, and delivers results through a REST API and webhooks. Used by parking lots, condominiums and fleets in Brazil.
-
 **Reconhecimento automático de placas veiculares brasileiras.**
 Conecte câmeras IP ou envie imagens; receba as placas lidas pela API REST e por webhooks.
 
@@ -20,3 +17,8 @@ curl "https://placaflow.com.br/api/recognitions?limit=10" \
 ```
 
 Crie uma chave de API em Dashboard → Chaves de API.
+
+---
+
+**License plate recognition (LPR / ALPR) for Brazilian and Mercosur plates.**
+PlacaFlow reads plates from IP cameras (RTSP, RTMP, HLS) in the cloud or from single images, and delivers results through a REST API and webhooks. Used by parking lots, condominiums and fleets in Brazil.
