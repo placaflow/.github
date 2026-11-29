@@ -8,6 +8,7 @@ Conecte câmeras IP ou envie imagens; receba as placas lidas pela API REST e por
 - 🔌 API reference: https://placaflow.com.br/docs/api/api-endpoints
 - 🤖 For AI assistants (ChatGPT, Claude, Cursor): https://placaflow.com.br/llms-full.txt
 - 🎥 Demo: https://placaflow.com.br/demo
+- 💻 Exemplos de código: https://github.com/placaflow/exemplos
 
 ### Início rápido
 
